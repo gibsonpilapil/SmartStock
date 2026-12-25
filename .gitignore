@@ -1,0 +1,44 @@
+node_modules/
+vendor/
+backend/public/build/
+backend/storage/framework/views/*
+.env
+.env.*
+!.env.example
+.expo/
+*.log
+*.apk
+*.aab
+*.jks
+*.keystore
+archify/
+.agents/
+backend/token.txt
+mobile/android/
+mobile/ios/
+.superpowers/
+
+# Capstone manuscript, audit reports, and slides
+BALIGYA*
+baligya*
+phase3_work/
+/scripts/
+docs/superpowers/
+*.docx
+*.pptx
+*.pdf
+DOCUMENTATION_UPDATE_GUIDE.md
+IDEA.md
+
+# Screenshots & device captures (root level)
+phone_*.png
+screen_*.png
+
+# Python & IDE artifacts
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
